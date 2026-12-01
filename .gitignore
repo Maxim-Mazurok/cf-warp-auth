@@ -1,0 +1,7 @@
+# Local Cloudflare WARP installer; do not redistribute from this project.
+*.pkg
+
+# Runtime output and generated local state.
+*.log
+last-run-epoch
+.DS_Store
